@@ -4,6 +4,8 @@
 ![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/shincanx/moonflower-glasshouse-escape/rank.svg)
 ![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/shincanx/moonflower-glasshouse-escape/reward.svg)
 
+Bounty: https://make.fun/bounty/best-escape-room-game-20261221-1600
+
 An escape room game built for the make.fun bounty
 [Make the best escape room game](https://make.fun/c/best-escape-room-game-20261221-1600).
 
