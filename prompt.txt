@@ -1,0 +1,12 @@
+Build the best escape room game for the make.fun bounty
+best-escape-room-game-20261221-1600: one complete room in a single frame,
+two or three locks, a clue hidden in plain sight, a keypad or dial, and an
+inventory of what you have found. Played with keyboard and mouse in desktop
+Chrome from static files under game/, no network. Hand in with main.ts
+(Node 22) copying game/ and screenshots/ to the output and writing
+dossier.json via buildDossier from vendor/makefun-game.ts, unchanged.
+Three or four real browser screenshots in screenshots/, the first the cover.
+Entry: "Moonflower Glasshouse — The Night Gardener's Locks", a moonlit
+glasshouse with three chained locks: an irrigation valve that wakes
+moonflowers whose digits open a seed safe, whose brass shears free a vine
+glass door whose dial must face the watching moon.
